@@ -30,7 +30,8 @@ end
 %% Documentation
 subgraph "Documentation"
   issue60["<a href='https://github.com/Oncostat/grstat/issues/60'>#60 Création d'un manuel <br>pour l'utilisation de R <br>en Recherche Clinique</a>"]
-  issue58["<a href='https://github.com/Oncostat/grstat/issues/58'>#58 Calcul des ORR & DOR</a>"]
+  issue58["<a href='https://github.com/Oncostat/grstat/issues/58'>#58 Calcul des ORR </a>"]
+  issue65["<a href='https://github.com/Oncostat/grstat/issues/65'>#65 Calcul des DOR, PFS and OS </a>"]
   issue49["<a href='https://github.com/Oncostat/grstat/issues/49'>#49 Faire un logo</a>"]
   issue40["<a href='https://github.com/Oncostat/grstat/issues/40'>#40 Faire une vignette AE</a>"]
 end
