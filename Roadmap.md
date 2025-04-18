@@ -23,17 +23,17 @@ end
 
 %% Data
 subgraph "Data"
-  issue48["<a href='https://github.com/Oncostat/grstat/issues/48'>#48 Ajouter table RECIST <br>dans grstat_example()</a>"]
-  issue61["<a href='https://github.com/Oncostat/grstat/issues/61'>#61 Ajouter table FU <br>dans grstat_example()</a>"]
+  issue48["<a href='https://github.com/Oncostat/grstat/issues/48'>#48 grstat_example() <br>RECIST</a>"]
+  issue61["<a href='https://github.com/Oncostat/grstat/issues/61'>#61 grstat_example() <br>FU</a>"]
 end
 
 %% Documentation
 subgraph "Documentation"
   issue60["<a href='https://github.com/Oncostat/grstat/issues/60'>#60 Création d'un manuel <br>pour l'utilisation de R <br>en Recherche Clinique</a>"]
-  issue58["<a href='https://github.com/Oncostat/grstat/issues/58'>#58 Calcul des ORR </a>"]
-  issue65["<a href='https://github.com/Oncostat/grstat/issues/65'>#65 Calcul des DOR, PFS and OS </a>"]
+  issue58["<a href='https://github.com/Oncostat/grstat/issues/58'>#58 Vignette : Calcul des <br>ORR </a>"]
+  issue65["<a href='https://github.com/Oncostat/grstat/issues/65'>#65 Vignette : Calcul des <br>DOR, PFS and OS </a>"]
+  issue40["<a href='https://github.com/Oncostat/grstat/issues/40'>#40 Vignette : description <br>des AE</a>"]
   issue49["<a href='https://github.com/Oncostat/grstat/issues/49'>#49 Faire un logo</a>"]
-  issue40["<a href='https://github.com/Oncostat/grstat/issues/40'>#40 Faire une vignette AE</a>"]
 end
 
 %% Validation
@@ -43,8 +43,18 @@ subgraph "Validation"
   issue19["<a href='https://github.com/Oncostat/grstat/issues/19'>#19 Valider les <br>Waterfall plots</a>"]
 end
 
+
+%% Issues dépendantes des tables RECIST
 issue48 --> issue39
 issue48 --> issue45
+issue48 --> issue58
+issue48 --> issue65
+issue48 --> issue19
+
+%% Issues dépendantes des tables FU
+issue61 --> issue65
+issue61 --> issue39
+issue61 --> issue65
 
 
 ```
