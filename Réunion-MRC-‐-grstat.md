@@ -14,7 +14,7 @@ https://oncostat.github.io/grstat/reference/index.html
   * Graphique : `waterfall_plot()`
 * Checks RECIST
 * Nouveau projet : [`gr_new_project()`](https://oncostat.github.io/grstat/reference/gr_new_project.html)
-* Raport standard : [`gr_officer_template()`](https://oncostat.github.io/grstat/reference/gr_officer_template.html)
+* Rapport standard : [`gr_officer_template()`](https://oncostat.github.io/grstat/reference/gr_officer_template.html)
 
 ### Réunion future
 
