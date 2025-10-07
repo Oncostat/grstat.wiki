@@ -2,19 +2,25 @@
 
 https://oncostat.github.io/grstat/reference/index.html
 
+### Prochaine réunion
+
 * Présentation de grstat
 * Présentation des AE
-  * `ae_table_grade` et soc
-  * Graphiques
+  * [`ae_table_grade()`](https://oncostat.github.io/grstat/reference/ae_table_grade.html) et soc
+  * Graphiques : butterfly, barplots
 * Présentation du BOR
   * `calc_best_response()`
-  * `ORR_table()`
-  * `waterfall_plot()`
+  * `ORR_table()` (à renommer ? `BOR_table()` ?
+  * Graphique : `waterfall_plot()`
+* Checks RECIST
+* Nouveau projet : [`gr_new_project()`](https://oncostat.github.io/grstat/reference/gr_new_project.html)
+* Raport standard : [`gr_officer_template()`](https://oncostat.github.io/grstat/reference/gr_officer_template.html)
 
-### A présenter plus tard
+### Réunion future
 
-* boin_plot()
-* swimmerplot_recist()
+* [`boin_plot()`](https://oncostat.github.io/grstat/reference/boin_plot.html)
+* `swimmerplot_recist()`
+* [`survfit_stack()`](https://oncostat.github.io/grstat/reference/survfit_stack.html)`
 
 # Points de décision
 
@@ -45,10 +51,3 @@ For CR & PR confirmation of response had to be demonstrated with an assessment 4
 As stated in the protocol: «For equivocal findings of progression (e.g., very small and uncertain new lesions; cystic changes or necrosis in existing lesions), treatment may continue until the next scheduled assessment». 
 Therefore, some patients had a response after a progressive disease response, in that case best response was examined before and after PD. 
 Scans conducted after initiating new anti-cancer therapy were not included in the ORR analyses.
-
-Questions:
--Les 28 jours pour la confirmation dans les essais rando (ou uniquement les essais non-rando ?)
--La confirmation existe toujours en 1.1 pour les essais rando (ou uniquement les essais non-rando)?
--Quand PR/NE ou SD/PR est-ce que ça confirme la PR ?
--Quand CR/NE ou SD/CR (même si c'est pas censé exister en théorie) est-ce que ça confirme la CR ?
--Pour la date de confirmation, est-ce qu'on prend la première ou la deuxième date ?
