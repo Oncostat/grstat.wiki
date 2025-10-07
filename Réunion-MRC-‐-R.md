@@ -1,7 +1,22 @@
-# Liste des décisions de service
+# Ordre du jour
 
-Ce wiki est une liste des décisions qu'il faudra présenter au service.
-N'importe qui dans l'équipe peut modifier ce post.
+https://oncostat.github.io/grstat/reference/index.html
+
+* Présentation de grstat
+* Présentation des AE
+  * `ae_table_grade` et soc
+  * Graphiques
+* Présentation du BOR
+  * `calc_best_response()`
+  * `ORR_table()`
+  * `waterfall_plot()`
+
+### A présenter plus tard
+
+* boin_plot()
+* swimmerplot_recist()
+
+# Points de décision
 
 ## Calcul de la "best response" : gestion des égalités
 
