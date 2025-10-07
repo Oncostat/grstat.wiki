@@ -45,3 +45,10 @@ For CR & PR confirmation of response had to be demonstrated with an assessment 4
 As stated in the protocol: «For equivocal findings of progression (e.g., very small and uncertain new lesions; cystic changes or necrosis in existing lesions), treatment may continue until the next scheduled assessment». 
 Therefore, some patients had a response after a progressive disease response, in that case best response was examined before and after PD. 
 Scans conducted after initiating new anti-cancer therapy were not included in the ORR analyses.
+
+Questions:
+-Les 28 jours pour la confirmation dans les essais rando (ou uniquement les essais non-rando ?)
+-La confirmation existe toujours en 1.1 pour les essais rando (ou uniquement les essais non-rando)?
+-Quand PR/NE ou SD/PR est-ce que ça confirme la PR ?
+-Quand CR/NE ou SD/CR (même si c'est pas censé exister en théorie) est-ce que ça confirme la CR ?
+-Pour la date de confirmation, est-ce qu'on prend la première ou la deuxième date ?
