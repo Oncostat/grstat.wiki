@@ -54,4 +54,4 @@ Scans conducted after initiating new anti-cancer therapy were not included in th
 
 ## AE GRADE table
 
-je pense qu il serait important de ne pas compter les AE avant enrolment c a dire AESGO!=1. qu en pensez vous??
+je pense qu il serait important de ne pas compter les AE avant enrolment c a dire AESGO!=1, voir date < date_enroll. qu en pensez vous??
